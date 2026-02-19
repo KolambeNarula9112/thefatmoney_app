@@ -1,3 +1,4 @@
+
 # flutter-fat-money
 
 sdks:
@@ -14,3 +15,4 @@ https://fvm.app/
 
 and if not working then use older java version like 17
 and add org.gradle.java.home=C:\\Program Files\\Java\\jdk-17 to android\gradle.properties
+=======
