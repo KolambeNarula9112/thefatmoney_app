@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "529375250234",
+    "project_id": "fat-money-application",
+    "storage_bucket": "fat-money-application.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529375250234:android:b1c59ed4a6ec7bb9fcb203",
+        "android_client_info": {
+          "package_name": "com.thefatmoney"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "529375250234-4fhgqcfeqs0a0u7f40ogo098k11adc7u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.thefatmoney",
+            "certificate_hash": "2e7e69dfae384c13e50aa1455280593a5714f93c"
+          }
+        },
+        {
+          "client_id": "529375250234-ndm3pg4h98adnrqmrlt2mimti0i21ehd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.thefatmoney",
+            "certificate_hash": "998d9458c2093e45f51bc7e2ccaaa4d38c70c562"
+          }
+        },
+        {
+          "client_id": "529375250234-rr44e2dftb4j0g09pmd32r5nk2jhsah4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.thefatmoney",
+            "certificate_hash": "f1aa66b5656bb26cf9a5ebb56e00818fafeaac4d"
+          }
+        },
+        {
+          "client_id": "529375250234-n1jr7gaj9bd7p1oqtbri6f1teekv0qra.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAAO6YnPNLA2NVSFbGTVIGdpMGWcI0wig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "529375250234-fg5via1q33203ie9nbsc0jluduf5d4mi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "529375250234-fcrgl8om1sdtdj35athfpi2676mbdb5n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.thefatmoney.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

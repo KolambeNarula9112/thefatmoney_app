@@ -1,0 +1,108 @@
+adb shell 'am start -a android.intent.action.VIEW \
+>>     -c android.intent.category.BROWSABLE \
+>>     -d "<LINK>"' \
+
+Settings Screen
+thefatmoney://deeplink.thefatmoney.com/settings
+
+Transaction Screen(NEW_BOTTOM_BAR)
+thefatmoney://deeplink.thefatmoney.com/transactions
+
+Transaction Screen(NEW_BOTTOM_BAR)
+thefatmoney://deeplink.thefatmoney.com/account
+
+Budget Screen (NEW_BOTTOM_BAR)
+thefatmoney://deeplink.thefatmoney.com/budget
+
+Stats
+thefatmoney://deeplink.thefatmoney.com/stats
+
+Accounting->Stats->Income
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=stats\&statsTabIndex=income
+
+Accounting->Stats->Income->Income By Category
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=dashboard\&statsTabIndex=income\&id=58cb8ea1-be3e-48d9-a8b0-5588d55cdd04
+
+Accounting->Stats->Expenses
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=stats\&statsTabIndex=expenses
+
+Accounting->Stats->Expenses->Expenses By Category
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=dashboard\&statsTabIndex=expenses\&id=58cb8ea1-be3e-48d9-a8b0-5588d55cdd04
+
+Accounting->Dashboard
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=dashboard
+
+Accounting->Transaction
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=transaction
+
+Accounting->Transaction->Budget
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=transaction\&transactionTabIndex=budget
+
+Accounting->Transaction->Suspense
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=transaction\&transactionTabIndex=suspense
+
+Accounting->Accounts
+thefatmoney://deeplink.thefatmoney.com/accounting?accountingTabIndex=accounts
+
+Loan Screen-> Dashboard
+thefatmoney://deeplink.thefatmoney.com/loan
+
+Loan Screen-> Application
+thefatmoney://deeplink.thefatmoney.com/loan?loanTapIndex=1
+
+Loan Screen-> All Loans
+thefatmoney://deeplink.thefatmoney.com/loan?loanTapIndex=2
+
+Loan Screen-> Upcoming
+thefatmoney://deeplink.thefatmoney.com/loan?loanTapIndex=3
+
+Add Loan
+thefatmoney://deeplink.thefatmoney.com/add_loan
+
+Trading Screen-> Dashboard
+thefatmoney://deeplink.thefatmoney.com/trading
+
+Trading-> Portfolio
+thefatmoney://deeplink.thefatmoney.com/trading?tradingTabIndex=1
+
+Trading-> Watchlist
+thefatmoney://deeplink.thefatmoney.com/trading?tradingTabIndex=2
+
+Trading-> Orders
+thefatmoney://deeplink.thefatmoney.com/trading?tradingTabIndex=3
+
+Insurance Screen
+thefatmoney://deeplink.thefatmoney.com/insurance
+
+Home Screen
+thefatmoney://deeplink.thefatmoney.com/home
+
+Loan Congratulations Page
+thefatmoney://deeplink.thefatmoney.com/congratulations?loanId=123445
+
+Connect Broker
+thefatmoney://deeplink.thefatmoney.com/connect_broker?broker=ZERODHA
+
+Buy
+thefatmoney://deeplink.thefatmoney.com/connect_broker?broker=ZERODHA&direction=BUY&url=https://www.google.com
+
+Specific Broker Holding
+thefatmoney://deeplink.thefatmoney.com/portfolio?broker=ZERODHA
+
+Utility Screen
+thefatmoney://deeplink.thefatmoney.com/utilities
+
+Chat Screen
+thefatmoney://deeplink.thefatmoney.com/chat
+
+Add Account
+thefatmoney://deeplink.thefatmoney.com/add_account
+
+Add Budget
+thefatmoney://deeplink.thefatmoney.com/add_budget
+
+Personal Requirement Loan Screen
+thefatmoney://deeplink.thefatmoney.com/personal_loan_screen
+
+Referral Link
+thefatmoney://deeplink.thefatmoney.com/sign_up?referrer=12345

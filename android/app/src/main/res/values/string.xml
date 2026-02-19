@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="facebook_app_id">1224002716229918</string>
+    <string name="facebook_client_token">1103fe3bf12916d957c10a3f20a15ffa</string>
+    <string name="fb_login_protocol_scheme">fb1224002716229918</string>
+    <string name="app_name">The FAT Money</string>
+</resources>

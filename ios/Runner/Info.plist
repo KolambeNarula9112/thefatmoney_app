@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>CADisableMinimumFrameDurationOnPhone</key>
+		<true/>
+		<key>CFBundleDevelopmentRegion</key>
+		<string>$(DEVELOPMENT_LANGUAGE)</string>
+		<key>CFBundleDisplayName</key>
+		<string>TFM</string>
+		<key>CFBundleExecutable</key>
+		<string>$(EXECUTABLE_NAME)</string>
+		<key>CFBundleIdentifier</key>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+		<key>CFBundleInfoDictionaryVersion</key>
+		<string>6.0</string>
+		<key>CFBundleName</key>
+		<string>The FAT Money</string>
+		<key>CFBundlePackageType</key>
+		<string>APPL</string>
+		<key>CFBundleShortVersionString</key>
+		<string>$(FLUTTER_BUILD_NAME)</string>
+		<key>CFBundleSignature</key>
+		<string>????</string>
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLName</key>
+				<string>deeplink.thefatmoney.com</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>https</string>
+				</array>
+			</dict>
+			<dict>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>fb1224002716229918</string>
+				</array>
+			</dict>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLName</key>
+				<string>deeplink.thefatmoney.com</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>http</string>
+				</array>
+			</dict>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLName</key>
+				<string>deeplink.thefatmoney.com</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>thefatmoney</string>
+				</array>
+			</dict>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>com.googleusercontent.apps.529375250234-fcrgl8om1sdtdj35athfpi2676mbdb5n</string>
+				</array>
+			</dict>
+		</array>
+		<key>CFBundleVersion</key>
+		<string>$(FLUTTER_BUILD_NUMBER)</string>
+		<key>FlutterDeepLinkingEnabled</key>
+		<false/>
+		<key>GIDClientID</key>
+		<string>529375250234-fcrgl8om1sdtdj35athfpi2676mbdb5n.apps.googleusercontent.com</string>
+		<key>LSApplicationQueriesSchemes</key>
+		<array>
+			<string>http</string>
+			<string>https</string>
+			<string>gpay</string>
+			<string>upi</string>
+			<string>ppe</string>
+			<string>tez</string>
+			<string>phonepe</string>
+			<string>paytmmp</string>
+			<string>credpay</string>
+			<string>mobikwik</string>
+			<string>freecharge</string>
+			<string>in.fampay.app</string>
+			<string>bhim</string>
+			<string>amazonpay</string>
+			<string>navi</string>
+			<string>kiwi</string>
+			<string>payzapp</string>
+			<string>jupiter</string>
+			<string>omnicard</string>
+			<string>icici</string>
+			<string>popclubapp</string>
+			<string>sbiyono</string>
+			<string>myjio</string>
+			<string>slice-upi</string>
+			<string>bobupi</string>
+			<string>shriramone</string>
+			<string>indusmobile</string>
+			<string>whatsapp</string>
+		</array>
+		<key>LSRequiresIPhoneOS</key>
+		<true/>
+		<key>NSAppTransportSecurity</key>
+		<dict>
+			<key>NSAllowsArbitraryLoads</key>
+			<true/>
+		</dict>
+		<key>NSCameraUsageDescription</key>
+		<string>This app needs access to your camera to let you click and upload pictures.</string>
+		<key>NSContactsUsageDescription</key>
+		<string>Access to contacts lets you send payments and recharges to people you know, faster and easier.</string>
+		<key>NSFaceIDUsageDescription</key>
+		<string>Please allow Face ID permission to add extra layer of security</string>
+		<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+		<string>We use your location to provide continuous tracking, even when the app is in the background.</string>
+		<key>NSLocationAlwaysUsageDescription</key>
+		<string>This app needs access to your location.</string>
+		<key>NSLocationWhenInUseUsageDescription</key>
+		<string>We use your location to enhance your experience while you're actively using the app.</string>
+		<key>NSMicrophoneUsageDescription</key>
+		<string>We need microphone access for audio input</string>
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>This app needs access to your photo library to let you upload pictures.</string>
+		<key>NSPhotoLibraryAddUsageDescription</key>
+		<string>This app requires permission to save images to your photo library.</string>
+		<key>NSSpeechRecognitionUsageDescription</key>
+		<string>We need speech recognition for audio input</string>
+		<key>UIApplicationSupportsIndirectInputEvents</key>
+		<true/>
+		<key>UIBackgroundModes</key>
+		<array>
+			<string>remote-notification</string>
+			<string>fetch</string>
+		</array>
+		<key>UILaunchStoryboardName</key>
+		<string>LaunchScreen</string>
+		<key>UIMainStoryboardFile</key>
+		<string>Main</string>
+		<key>UIStatusBarHidden</key>
+		<false/>
+		<key>FirebaseCrashlyticsCollectionEnabled</key>
+		<true/>
+		<key>UISupportedInterfaceOrientations</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+		</array>
+		<key>UISupportedInterfaceOrientations~ipad</key>
+		<array>
+			<string>UIInterfaceOrientationLandscapeLeft</string>
+			<string>UIInterfaceOrientationLandscapeRight</string>
+			<string>UIInterfaceOrientationPortrait</string>
+			<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		</array>
+		<key>FacebookAppID</key>
+		<string>1224002716229918</string>
+		<key>FacebookClientToken</key>
+		<string>1103fe3bf12916d957c10a3f20a15ffa</string>
+		<key>FacebookDisplayName</key>
+		<string>The FAT Money</string>
+		<key>UIViewControllerBasedStatusBarAppearance</key>
+		<false/>
+		<key>NSContactsUsageDescription</key>
+		<string>This app requires access to your contacts to enhance your experience.</string>
+		<key>PermissionGroupNotification</key>
+		<string>This app needs permission to send you notifications about important updates.</string>
+		<key>NSAppleMusicUsageDescription</key>
+		<string>This app requires access to your music library to provide an enhanced experience.</string>
+	</dict>
+</plist>

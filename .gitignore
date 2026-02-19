@@ -1,0 +1,23 @@
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+.dart_tool
+
+analysis_options.yaml
+.metadata
+
+#android
+android/.kotlin/errors
+#ios
+macos
+web
+test
+linux
+windows
+build
+.idea
+
+# FVM Version Cache
+.fvm/
+.fvmrc
+.DS_Store

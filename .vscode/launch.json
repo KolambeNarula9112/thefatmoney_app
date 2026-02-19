@@ -1,0 +1,47 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        
+
+        {
+            "name": "flutter-fat-money",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter-fat-money (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter-fat-money (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "month_year_picker",
+            "cwd": "packages\\month_year_picker",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "month_year_picker (profile mode)",
+            "cwd": "packages\\month_year_picker",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "month_year_picker (release mode)",
+            "cwd": "packages\\month_year_picker",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}

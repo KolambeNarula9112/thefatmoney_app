@@ -1,0 +1,32 @@
+// class BankList {
+//   static final List<String> allBanks = [
+//     'State Bank of India',
+//     'HDFC Bank',
+//     'ICICI Bank',
+//     'Axis Bank',
+//     'Punjab National Bank',
+//     'Bank of Baroda',
+//     'Kotak Mahindra Bank',
+//     'Yes Bank',
+//     'Canara Bank',
+//     'Bank of India',
+//     'Union Bank of India',
+//     'Indian Bank',
+//     'IDFC First Bank',
+//     'IDBI Bank',
+//     'RBL Bank',
+//     'Central Bank of India',
+//     'Indian Overseas Bank',
+//     'Bajaj Finance Bank',
+//     'Federal Bank',
+//     'Corporation Bank',
+//     'UCO Bank',
+//     'South Indian Bank',
+//     'Lakshmi Vilas Bank',
+//     'Syndicate Bank',
+//     'Vijaya Bank',
+//     'Andhra Bank',
+//     'Dena Bank',
+//     'Other'
+//   ];
+// }
